@@ -1,0 +1,7 @@
+simpy
+numpy
+pandas
+plotly
+streamlit
+openpyxl
+
